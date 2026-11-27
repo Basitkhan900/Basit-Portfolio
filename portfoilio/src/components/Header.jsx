@@ -173,8 +173,8 @@ const Header = () => {
         {/* Right — Photo */}
         <motion.div
           className="flex-shrink-0 flex justify-center items-center w-full md:w-auto mt-10 md:mt-0"
-          initial={{ opacity: 0, scale: 0.8, rotate: -5 }}
-          whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
+          initial={{ opacity: 0, scale: 0.8 }}
+          whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, ease: "easeOut" }}
           viewport={{ once: true }}
         >
@@ -188,17 +188,6 @@ const Header = () => {
             }}
             className="relative flex justify-center items-center"
           >
-            {/* Glow ring */}
-            <div
-              className="absolute inset-0 rounded-full animate-spin"
-              style={{
-                background: "conic-gradient(from 0deg, transparent 0%, transparent 40%, #7c3aed 80%, #4f46e5 100%)",
-                padding: "4px",
-                borderRadius: "9999px",
-                filter: "blur(3px)",
-                opacity: isDark ? 0.8 : 0.65,
-              }}
-            />
             <div
               className="relative w-[260px] h-[260px] md:w-[380px] md:h-[380px] rounded-full flex justify-center items-center p-3 md:p-5 transition-all duration-300"
               style={{

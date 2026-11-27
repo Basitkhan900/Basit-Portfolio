@@ -5,7 +5,7 @@ import { useTheme } from "../context/ThemeContext";
 
 const contactInfo = [
   { icon: FaEnvelope, label: "Email", value: "basitbangash8899@gmail.com" },
-  { icon: FaPhoneAlt, label: "Phone", value: "+92 3368222900" },
+  { icon: FaPhoneAlt, label: "Phone", value: "+923368222900" },
   { icon: FaMapMarkerAlt, label: "Location", value: "Pakistan" },
 ];
 
