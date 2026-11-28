@@ -18,8 +18,8 @@ const data = [
     {
         id: 1,
         image: Lumyana,
-        title: "Lumyana E-commerce Platform",
-        disc: "A modern and responsive full-stack E-commerce website built with the MERN Stack. Lumyana provides a smooth online shopping experience with product browsing, categories, cart management, user authentication, and secure order processing.",
+        title: "Lumyana ecommerce Platform",
+        disc: "A modern and responsive full-stack ecommerce website built with the MERN Stack. Lumyana provides a smooth online shopping experience with product browsing, categories, cart management, user authentication, and secure order processing. It also features an integrated AI chat assistant that helps customers find products, answer questions, and get instant support.",
         live: "https://lumyana-website.vercel.app/",
         co: "https://github.com/SabreenAfd/GFPG.git",
     },
@@ -42,8 +42,8 @@ const data = [
     {
         id: 4,
         image: pic,
-        title: "Hadi Mart E-Commerce website",
-        disc: "Hadi Mart is a modern e-commerce store built with Next.js, TypeScript and Tailwind CSS, backed by a Node.js, Express.js and MongoDB API. It includes an AI chatbot that helps customers find products and a powerful admin dashboard for managing products, orders and store content",
+        title: "Hadi Mart ecommerce website",
+        disc: "Hadi Mart is a modern ecommerce store built with Next.js, TypeScript and Tailwind CSS, backed by a Node.js, Express.js and MongoDB API. It includes an AI chatbot that helps customers find products and a powerful admin dashboard for managing products, orders and store content",
         live: "https://hadi-mart.vercel.app/",
         co: "https://github.com/Basitkhan900/hadi-mart.git",
     },
@@ -58,7 +58,7 @@ const data = [
     {
         id: 6,
         image: ecom,
-        title: "E-commrace Chappal web app",
+        title: "ecommerce Chappal web app",
         disc: "Build In React tailwind & User can see products, add to cart products And filter Products",
         live: "https://chappal-web.vercel.app/",
         co: "https://github.com/Basitkhan900/Ecom-chappal-web.git",
