@@ -20,7 +20,7 @@ const data = [
         image: Lumyana,
         title: "Lumyana E-commerce Platform",
         disc: "A modern and responsive full-stack E-commerce website built with the MERN Stack. Lumyana provides a smooth online shopping experience with product browsing, categories, cart management, user authentication, and secure order processing.",
-        live: "https://lumyana.com/",
+        live: "https://lumyana-website.vercel.app/",
         co: "https://github.com/SabreenAfd/GFPG.git",
     },
     {
